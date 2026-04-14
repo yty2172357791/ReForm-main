@@ -1,0 +1,20 @@
+# 拦截所有大文件和模型权重
+output_*/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# 拦截数据集文件
+*.jsonl
+*.json
+*.csv
+
+# 拦截别人跑的代码仓库 (防止Git嵌套混乱)
+chen-gx/
+chen_code/
+
+# 系统缓存
+__pycache__/
+*.pyc
